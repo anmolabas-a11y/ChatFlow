@@ -1,0 +1,40 @@
+{
+  "name": "chatflow-frontend",
+  "version": "1.0.0",
+  "description": "ChatFlow - Real-time messaging app frontend",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "socket.io-client": "^4.6.1",
+    "zustand": "^4.4.7",
+    "axios": "^1.6.2",
+    "js-cookie": "^3.0.5",
+    "date-fns": "^3.0.6",
+    "react-hot-toast": "^2.4.1",
+    "emoji-picker-react": "^4.6.4",
+    "react-dropzone": "^14.2.3",
+    "wavesurfer.js": "^7.6.2",
+    "framer-motion": "^10.16.16",
+    "@radix-ui/react-tooltip": "^1.0.7",
+    "@radix-ui/react-dropdown-menu": "^2.0.6",
+    "@radix-ui/react-dialog": "^1.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "typescript": "^5.3.3",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "^14.0.4"
+  }
+}
